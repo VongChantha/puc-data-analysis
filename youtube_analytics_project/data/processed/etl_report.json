@@ -1,0 +1,40 @@
+{
+  "videos": {
+    "raw_video_rows_by_country": {
+      "CA": 273842,
+      "GB": 273822,
+      "IN": 256438,
+      "US": 273784
+    },
+    "raw_video_rows_total": 1077886,
+    "dedup_snapshot_rows": 1062821,
+    "unique_video_country_rows": 239225,
+    "unique_video_ids_global": 167829,
+    "date_min": "2020-08-12",
+    "date_max": "2026-12-30",
+    "total_title_emojis_found": 39155,
+    "pct_videos_with_emoji": 9.74
+  },
+  "comments": {
+    "raw_comment_rows": 18408,
+    "clean_comment_rows": 17839,
+    "duplicates_or_nulls_removed": 569,
+    "actual_sentiment_dist": {
+      "positive": 11023,
+      "neutral": 4499,
+      "negative": 2317
+    },
+    "vader_sentiment_dist": {
+      "positive": 12216,
+      "neutral": 3122,
+      "negative": 2501
+    },
+    "vader_vs_actual_agreement_pct": 70.92
+  },
+  "sqlite_tables": {
+    "videos_unique": 239225,
+    "monthly_trends": 2595,
+    "comments_scored": 17839,
+    "emoji_summary": 30
+  }
+}

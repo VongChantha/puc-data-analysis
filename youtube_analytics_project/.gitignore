@@ -1,0 +1,15 @@
+# Secrets, virtual env & local caches
+.env
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large raw & processed data files (reproducible via scripts/01 & scripts/02)
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.db
+data/processed/*.json
+!data/processed/etl_report.json
