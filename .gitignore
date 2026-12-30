@@ -6,3 +6,6 @@ __pycache__/
 .ipynb_checkpoints/
 data/raw/*.csv
 setup_check.csv
+notebooks/good_project.ipynb
+notebooks/weak_project.ipynb
+notebooks/t_*.ipynb
